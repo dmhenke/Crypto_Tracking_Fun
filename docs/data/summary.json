@@ -1,30 +1,30 @@
 {
-  "generated_utc": "2026-12-06T07:40:28Z",
+  "generated_utc": "2026-12-07T08:21:42Z",
   "ref_date": "2021-01-14",
   "latest": {
     "BTC-USD": {
-      "date": "2026-12-05",
-      "close": 43023.47,
-      "chg_1d": -5.32354751,
-      "chg_7d": -27.46716097,
-      "chg_30d": -43.36711551,
-      "chg_365d": -51.84584436
+      "date": "2026-12-06",
+      "close": 46390.51,
+      "chg_1d": 7.82605401,
+      "chg_7d": -22.60353894,
+      "chg_30d": -38.74307021,
+      "chg_365d": -48.03230095
     },
     "ETH-USD": {
-      "date": "2026-12-05",
-      "close": 1328.01,
-      "chg_1d": -6.07800842,
-      "chg_7d": -19.31160191,
-      "chg_30d": -40.57083786,
-      "chg_365d": -56.06413001
+      "date": "2026-12-06",
+      "close": 1430.81,
+      "chg_1d": 7.74090557,
+      "chg_7d": -13.52009671,
+      "chg_30d": -35.99225184,
+      "chg_365d": -52.92040814
     },
     "ADA-USD": {
-      "date": "2026-12-05",
-      "close": 0.1221,
-      "chg_1d": 0.42770192,
-      "chg_7d": -16.1458691,
-      "chg_30d": -32.39951279,
-      "chg_365d": -70.63492063
+      "date": "2026-12-06",
+      "close": 0.12893,
+      "chg_1d": 5.59377559,
+      "chg_7d": -10.62045061,
+      "chg_30d": -29.90268037,
+      "chg_365d": -68.84243596
     },
     "GBTC": {
       "date": "2026-12-04",
@@ -61,6 +61,16 @@
   },
   "brief": [
     {
+      "asset": "BTC-USD",
+      "severity": 2,
+      "z": 2.68753462,
+      "ret": 0.07826054,
+      "hi52": false,
+      "lo52": false,
+      "drawdown": -0.628043,
+      "text": "BTC rose 7.8% on 2026-12-06, 2.7 standard deviations of its last 90 daily moves."
+    },
+    {
       "asset": "GBTC",
       "severity": 2,
       "z": -2.6036829,
@@ -83,22 +93,12 @@
     {
       "asset": "ETH-USD",
       "severity": 2,
-      "z": -2.16395553,
-      "ret": -0.06078008,
+      "z": 2.52721213,
+      "ret": 0.07740906,
       "hi52": false,
-      "lo52": true,
-      "drawdown": -0.72512026,
-      "text": "ETH fell 6.1% on 2026-12-05, 2.2 standard deviations of its last 90 daily moves. That is a new 52-week low."
-    },
-    {
-      "asset": "BTC-USD",
-      "severity": 2,
-      "z": -1.98184403,
-      "ret": -0.05323548,
-      "hi52": false,
-      "lo52": true,
-      "drawdown": -0.65503978,
-      "text": "BTC fell 5.3% on 2026-12-05, 2.0 standard deviations of its last 90 daily moves. That is a new 52-week low."
+      "lo52": false,
+      "drawdown": -0.70384208,
+      "text": "ETH rose 7.7% on 2026-12-06, 2.5 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "ETHE",
@@ -123,17 +123,12 @@
     {
       "asset": "ADA-USD",
       "severity": 1,
-      "z": 0.10931999,
-      "ret": 0.00427702,
+      "z": 1.39787352,
+      "ret": 0.05593776,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.95885703,
-      "text": "ADA rose 0.4% on 2026-12-05, 0.1 standard deviations of its last 90 daily moves."
-    },
-    {
-      "asset": "ADA-USD",
-      "severity": 1,
-      "text": "Cardano epoch 672 began 2026-12-05 21:44 UTC."
+      "drawdown": -0.95655558,
+      "text": "ADA rose 5.6% on 2026-12-06, 1.4 standard deviations of its last 90 daily moves."
     }
   ],
   "status": {
@@ -176,25 +171,25 @@
   },
   "qc": {
     "BTC-USD": {
-      "rows": 2165,
+      "rows": 2166,
       "first": "2021-01-01",
-      "last": "2026-12-05",
+      "last": "2026-12-06",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.17807628
     },
     "ETH-USD": {
-      "rows": 2165,
+      "rows": 2166,
       "first": "2021-01-01",
-      "last": "2026-12-05",
+      "last": "2026-12-06",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.32308051
     },
     "ADA-USD": {
-      "rows": 2089,
+      "rows": 2090,
       "first": "2021-03-18",
-      "last": "2026-12-05",
+      "last": "2026-12-06",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.54449643
