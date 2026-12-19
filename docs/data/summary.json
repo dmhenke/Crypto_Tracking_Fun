@@ -1,134 +1,134 @@
 {
-  "generated_utc": "2026-12-18T05:29:50Z",
+  "generated_utc": "2026-12-19T05:19:14Z",
   "ref_date": "2021-01-14",
   "latest": {
     "BTC-USD": {
-      "date": "2026-12-17",
-      "close": 44770.85,
-      "chg_1d": 1.79281089,
-      "chg_7d": -4.50724906,
-      "chg_30d": -30.98711979,
-      "chg_365d": -48.06754501
+      "date": "2026-12-18",
+      "close": 45696.65,
+      "chg_1d": 2.06786335,
+      "chg_7d": -2.63744042,
+      "chg_30d": -27.44457081,
+      "chg_365d": -46.52862239
     },
     "ETH-USD": {
-      "date": "2026-12-17",
-      "close": 1435.58,
-      "chg_1d": 5.65834989,
-      "chg_7d": -0.86184274,
-      "chg_30d": -21.21504816,
-      "chg_365d": -49.3130903
+      "date": "2026-12-18",
+      "close": 1514.88,
+      "chg_1d": 5.52389975,
+      "chg_7d": 4.54441937,
+      "chg_30d": -14.6373349,
+      "chg_365d": -46.40571435
     },
     "ADA-USD": {
-      "date": "2026-12-17",
-      "close": 0.12695,
-      "chg_1d": 5.37018592,
-      "chg_7d": 2.16481571,
-      "chg_30d": -18.17595875,
-      "chg_365d": -65.42755991
+      "date": "2026-12-18",
+      "close": 0.13113,
+      "chg_1d": 3.2926349,
+      "chg_7d": 4.86205518,
+      "chg_30d": -13.33685811,
+      "chg_365d": -62.66230068
     },
     "GBTC": {
-      "date": "2026-12-16",
-      "close": 33.73,
-      "chg_1d": -3.43544231,
-      "chg_7d": -12.70703934,
-      "chg_30d": -32.70151636,
-      "chg_365d": -50.75193459
+      "date": "2026-12-18",
+      "close": 35.15,
+      "chg_1d": -0.98591549,
+      "chg_7d": -1.7607602,
+      "chg_30d": -27.05955592,
+      "chg_365d": -46.83103918
     },
     "IBIT": {
-      "date": "2026-12-16",
-      "close": 24.76,
-      "chg_1d": -3.54499416,
-      "chg_7d": -12.7247092,
-      "chg_30d": -32.69910302,
-      "chg_365d": -50.19110843
+      "date": "2026-12-18",
+      "close": 25.82,
+      "chg_1d": -0.88291747,
+      "chg_7d": -1.75038052,
+      "chg_30d": -26.97963801,
+      "chg_365d": -46.16346956
     },
     "ETHE": {
-      "date": "2026-12-16",
-      "close": 10.8,
-      "chg_1d": -3.48525469,
-      "chg_7d": -10.14975042,
-      "chg_30d": -25.82417582,
-      "chg_365d": -55.37190083
+      "date": "2026-12-18",
+      "close": 11.96,
+      "chg_1d": 0.50420168,
+      "chg_7d": 4.27201395,
+      "chg_30d": -14.57142857,
+      "chg_365d": -47.56685664
     },
     "ETHA": {
-      "date": "2026-12-16",
-      "close": 30.58,
-      "chg_1d": -3.53312303,
-      "chg_7d": -10.05882353,
-      "chg_30d": -25.65037685,
-      "chg_365d": -54.24895272
+      "date": "2026-12-18",
+      "close": 33.84,
+      "chg_1d": 0.44523598,
+      "chg_7d": 4.2835131,
+      "chg_30d": -14.50227388,
+      "chg_365d": -46.28571429
     }
   },
   "brief": [
     {
       "asset": "ETH-USD",
       "severity": 1,
-      "z": 1.74923253,
-      "ret": 0.0565835,
+      "z": 1.72268875,
+      "ret": 0.055239,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.70285475,
-      "text": "ETH rose 5.7% on 2026-12-17, 1.7 standard deviations of its last 90 daily moves."
+      "drawdown": -0.68644075,
+      "text": "ETH rose 5.5% on 2026-12-18, 1.7 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "ADA-USD",
       "severity": 1,
-      "z": 1.33732997,
-      "ret": 0.05370186,
+      "z": 0.85540126,
+      "ret": 0.03292635,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.95722277,
-      "text": "ADA rose 5.4% on 2026-12-17, 1.3 standard deviations of its last 90 daily moves."
-    },
-    {
-      "asset": "IBIT",
-      "severity": 2,
-      "z": -1.16684012,
-      "ret": -0.03544994,
-      "hi52": false,
-      "lo52": true,
-      "drawdown": -0.65268621,
-      "text": "IBIT fell 3.5% on 2026-12-16, 1.2 standard deviations of its last 90 daily moves. That is a new 52-week low."
-    },
-    {
-      "asset": "GBTC",
-      "severity": 2,
-      "z": -1.13446866,
-      "ret": -0.03435442,
-      "hi52": false,
-      "lo52": true,
-      "drawdown": -0.65731992,
-      "text": "GBTC fell 3.4% on 2026-12-16, 1.1 standard deviations of its last 90 daily moves. That is a new 52-week low."
-    },
-    {
-      "asset": "ETHA",
-      "severity": 2,
-      "z": -1.06597368,
-      "ret": -0.03533123,
-      "hi52": false,
-      "lo52": true,
-      "drawdown": -0.72141751,
-      "text": "ETHA fell 3.5% on 2026-12-16, 1.1 standard deviations of its last 90 daily moves. That is a new 52-week low."
-    },
-    {
-      "asset": "ETHE",
-      "severity": 2,
-      "z": -1.05649289,
-      "ret": -0.03485255,
-      "hi52": false,
-      "lo52": true,
-      "drawdown": -0.73894189,
-      "text": "ETHE fell 3.5% on 2026-12-16, 1.1 standard deviations of its last 90 daily moves. That is a new 52-week low."
+      "drawdown": -0.95581427,
+      "text": "ADA rose 3.3% on 2026-12-18, 0.9 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "BTC-USD",
       "severity": 1,
-      "z": 0.56822781,
-      "ret": 0.01792811,
+      "z": 0.66811792,
+      "ret": 0.02067863,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.64102936,
-      "text": "BTC rose 1.8% on 2026-12-17, 0.6 standard deviations of its last 90 daily moves."
+      "drawdown": -0.63360634,
+      "text": "BTC rose 2.1% on 2026-12-18, 0.7 standard deviations of its last 90 daily moves."
+    },
+    {
+      "asset": "GBTC",
+      "severity": 1,
+      "z": -0.31447393,
+      "ret": -0.00985915,
+      "hi52": false,
+      "lo52": false,
+      "drawdown": -0.64289343,
+      "text": "GBTC fell 1.0% on 2026-12-18, 0.3 standard deviations of its last 90 daily moves."
+    },
+    {
+      "asset": "IBIT",
+      "severity": 1,
+      "z": -0.28040718,
+      "ret": -0.00882917,
+      "hi52": false,
+      "lo52": false,
+      "drawdown": -0.63781737,
+      "text": "IBIT fell 0.9% on 2026-12-18, 0.3 standard deviations of its last 90 daily moves."
+    },
+    {
+      "asset": "ETHE",
+      "severity": 1,
+      "z": 0.14241762,
+      "ret": 0.00504202,
+      "hi52": false,
+      "lo52": false,
+      "drawdown": -0.71090232,
+      "text": "ETHE rose 0.5% on 2026-12-18, 0.1 standard deviations of its last 90 daily moves."
+    },
+    {
+      "asset": "ETHA",
+      "severity": 1,
+      "z": 0.12524748,
+      "ret": 0.00445236,
+      "hi52": false,
+      "lo52": false,
+      "drawdown": -0.69171905,
+      "text": "ETHA rose 0.4% on 2026-12-18, 0.1 standard deviations of its last 90 daily moves."
     }
   ],
   "status": {
@@ -146,19 +146,19 @@
     },
     "GBTC": {
       "ok": true,
-      "message": "1496 rows fetched"
+      "message": "1498 rows fetched"
     },
     "IBIT": {
       "ok": true,
-      "message": "736 rows fetched"
+      "message": "738 rows fetched"
     },
     "ETHE": {
       "ok": true,
-      "message": "1496 rows fetched"
+      "message": "1498 rows fetched"
     },
     "ETHA": {
       "ok": true,
-      "message": "604 rows fetched"
+      "message": "606 rows fetched"
     },
     "BTC-USD 16:00 ET": {
       "ok": true,
@@ -171,57 +171,57 @@
   },
   "qc": {
     "BTC-USD": {
-      "rows": 2177,
+      "rows": 2178,
       "first": "2021-01-01",
-      "last": "2026-12-17",
+      "last": "2026-12-18",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.17807628
     },
     "ETH-USD": {
-      "rows": 2177,
+      "rows": 2178,
       "first": "2021-01-01",
-      "last": "2026-12-17",
+      "last": "2026-12-18",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.32308051
     },
     "ADA-USD": {
-      "rows": 2101,
+      "rows": 2102,
       "first": "2021-03-18",
-      "last": "2026-12-17",
+      "last": "2026-12-18",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.54449643
     },
     "GBTC": {
-      "rows": 1496,
+      "rows": 1498,
       "first": "2021-01-04",
-      "last": "2026-12-16",
+      "last": "2026-12-18",
       "missing_calendar_days": null,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.22046704
     },
     "IBIT": {
-      "rows": 736,
+      "rows": 738,
       "first": "2024-01-11",
-      "last": "2026-12-16",
+      "last": "2026-12-18",
       "missing_calendar_days": null,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.15555577
     },
     "ETHE": {
-      "rows": 1496,
+      "rows": 1498,
       "first": "2021-01-04",
-      "last": "2026-12-16",
+      "last": "2026-12-18",
       "missing_calendar_days": null,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.27152379
     },
     "ETHA": {
-      "rows": 604,
+      "rows": 606,
       "first": "2024-07-23",
-      "last": "2026-12-16",
+      "last": "2026-12-18",
       "missing_calendar_days": null,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.2243483
