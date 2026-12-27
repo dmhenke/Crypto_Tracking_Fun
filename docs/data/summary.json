@@ -1,30 +1,30 @@
 {
-  "generated_utc": "2026-12-26T05:59:35Z",
+  "generated_utc": "2026-12-27T05:52:54Z",
   "ref_date": "2021-01-14",
   "latest": {
     "BTC-USD": {
-      "date": "2026-12-25",
-      "close": 49873.28,
-      "chg_1d": 1.40689509,
-      "chg_7d": 9.13990413,
-      "chg_30d": -17.40579506,
-      "chg_365d": -42.78729055
+      "date": "2026-12-26",
+      "close": 49303.86,
+      "chg_1d": -1.14173361,
+      "chg_7d": 4.80084191,
+      "chg_30d": -18.50004885,
+      "chg_365d": -43.52106127
     },
     "ETH-USD": {
-      "date": "2026-12-25",
-      "close": 1588.06,
-      "chg_1d": 1.79937051,
-      "chg_7d": 4.83074567,
-      "chg_30d": -6.05307682,
-      "chg_365d": -45.28346093
+      "date": "2026-12-26",
+      "close": 1578.12,
+      "chg_1d": -0.62592093,
+      "chg_7d": 0.96220283,
+      "chg_30d": -6.48787338,
+      "chg_365d": -46.05510985
     },
     "ADA-USD": {
-      "date": "2026-12-25",
-      "close": 0.13066,
-      "chg_1d": -0.29759634,
-      "chg_7d": -0.35842294,
-      "chg_30d": -10.35334477,
-      "chg_365d": -61.96215429
+      "date": "2026-12-26",
+      "close": 0.12692,
+      "chg_1d": -2.86239094,
+      "chg_7d": -4.94307969,
+      "chg_30d": -14.49744004,
+      "chg_365d": -63.67487121
     },
     "GBTC": {
       "date": "2026-12-24",
@@ -101,34 +101,34 @@
       "text": "ETHA rose 3.3% on 2026-12-24, 0.9 standard deviations of its last 90 daily moves."
     },
     {
-      "asset": "ETH-USD",
+      "asset": "ADA-USD",
       "severity": 1,
-      "z": 0.55517319,
-      "ret": 0.01799371,
+      "z": -0.79705886,
+      "ret": -0.02862391,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.6712935,
-      "text": "ETH rose 1.8% on 2026-12-25, 0.6 standard deviations of its last 90 daily moves."
+      "drawdown": -0.95723287,
+      "text": "ADA fell 2.9% on 2026-12-26, 0.8 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "BTC-USD",
       "severity": 1,
-      "z": 0.44306498,
-      "ret": 0.01406895,
+      "z": -0.36354972,
+      "ret": -0.01141734,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.60011831,
-      "text": "BTC rose 1.4% on 2026-12-25, 0.4 standard deviations of its last 90 daily moves."
+      "drawdown": -0.6046839,
+      "text": "BTC fell 1.1% on 2026-12-26, 0.4 standard deviations of its last 90 daily moves."
     },
     {
-      "asset": "ADA-USD",
+      "asset": "ETH-USD",
       "severity": 1,
-      "z": -0.08176126,
-      "ret": -0.00297596,
+      "z": -0.19492393,
+      "ret": -0.00625921,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.95597264,
-      "text": "ADA fell 0.3% on 2026-12-25, 0.1 standard deviations of its last 90 daily moves."
+      "drawdown": -0.67335094,
+      "text": "ETH fell 0.6% on 2026-12-26, 0.2 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "GBTC",
@@ -139,11 +139,6 @@
       "asset": "ETHE",
       "severity": 2,
       "text": "ETHE closed at an estimated +1.84% premium to its holdings, outside the usual ETF band."
-    },
-    {
-      "asset": "ADA-USD",
-      "severity": 1,
-      "text": "Cardano epoch 676 began 2026-12-25 21:44 UTC."
     }
   ],
   "status": {
@@ -186,25 +181,25 @@
   },
   "qc": {
     "BTC-USD": {
-      "rows": 2185,
+      "rows": 2186,
       "first": "2021-01-01",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.17807628
     },
     "ETH-USD": {
-      "rows": 2185,
+      "rows": 2186,
       "first": "2021-01-01",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.32308051
     },
     "ADA-USD": {
-      "rows": 2109,
+      "rows": 2110,
       "first": "2021-03-18",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.54449643
