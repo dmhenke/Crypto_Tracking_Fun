@@ -1,30 +1,30 @@
 {
-  "generated_utc": "2026-12-27T05:52:54Z",
+  "generated_utc": "2026-12-28T06:45:12Z",
   "ref_date": "2021-01-14",
   "latest": {
     "BTC-USD": {
-      "date": "2026-12-26",
-      "close": 49303.86,
-      "chg_1d": -1.14173361,
-      "chg_7d": 4.80084191,
-      "chg_30d": -18.50004885,
-      "chg_365d": -43.52106127
+      "date": "2026-12-27",
+      "close": 49249.08,
+      "chg_1d": -0.11110692,
+      "chg_7d": 6.13373963,
+      "chg_30d": -17.72415241,
+      "chg_365d": -43.91276421
     },
     "ETH-USD": {
-      "date": "2026-12-26",
-      "close": 1578.12,
-      "chg_1d": -0.62592093,
-      "chg_7d": 0.96220283,
-      "chg_30d": -6.48787338,
-      "chg_365d": -46.05510985
+      "date": "2026-12-27",
+      "close": 1577.69,
+      "chg_1d": -0.02724761,
+      "chg_7d": 2.4301092,
+      "chg_30d": -5.00650273,
+      "chg_365d": -46.45727279
     },
     "ADA-USD": {
-      "date": "2026-12-26",
-      "close": 0.12692,
-      "chg_1d": -2.86239094,
-      "chg_7d": -4.94307969,
-      "chg_30d": -14.49744004,
-      "chg_365d": -63.67487121
+      "date": "2026-12-27",
+      "close": 0.12371,
+      "chg_1d": -2.52915222,
+      "chg_7d": -6.5987165,
+      "chg_30d": -16.57562884,
+      "chg_365d": -66.52867965
     },
     "GBTC": {
       "date": "2026-12-24",
@@ -103,32 +103,32 @@
     {
       "asset": "ADA-USD",
       "severity": 1,
-      "z": -0.79705886,
-      "ret": -0.02862391,
+      "z": -0.70214508,
+      "ret": -0.02529152,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.95723287,
-      "text": "ADA fell 2.9% on 2026-12-26, 0.8 standard deviations of its last 90 daily moves."
+      "drawdown": -0.95831452,
+      "text": "ADA fell 2.5% on 2026-12-27, 0.7 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "BTC-USD",
       "severity": 1,
-      "z": -0.36354972,
-      "ret": -0.01141734,
+      "z": -0.03519787,
+      "ret": -0.00111107,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.6046839,
-      "text": "BTC fell 1.1% on 2026-12-26, 0.4 standard deviations of its last 90 daily moves."
+      "drawdown": -0.60512312,
+      "text": "BTC fell 0.1% on 2026-12-27, 0.0 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "ETH-USD",
       "severity": 1,
-      "z": -0.19492393,
-      "ret": -0.00625921,
+      "z": -0.00846046,
+      "ret": -0.00027248,
       "hi52": false,
       "lo52": false,
-      "drawdown": -0.67335094,
-      "text": "ETH fell 0.6% on 2026-12-26, 0.2 standard deviations of its last 90 daily moves."
+      "drawdown": -0.67343995,
+      "text": "ETH fell 0.0% on 2026-12-27, 0.0 standard deviations of its last 90 daily moves."
     },
     {
       "asset": "GBTC",
@@ -181,25 +181,25 @@
   },
   "qc": {
     "BTC-USD": {
-      "rows": 2186,
+      "rows": 2187,
       "first": "2021-01-01",
-      "last": "2026-12-26",
+      "last": "2026-12-27",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.17807628
     },
     "ETH-USD": {
-      "rows": 2186,
+      "rows": 2187,
       "first": "2021-01-01",
-      "last": "2026-12-26",
+      "last": "2026-12-27",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.32308051
     },
     "ADA-USD": {
-      "rows": 2110,
+      "rows": 2111,
       "first": "2021-03-18",
-      "last": "2026-12-26",
+      "last": "2026-12-27",
       "missing_calendar_days": 0,
       "nonpositive_close": 0,
       "largest_abs_daily_logret": 0.54449643
